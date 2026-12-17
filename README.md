@@ -8,6 +8,39 @@ I’m especially interested in what happens when a simulation and real hardware 
 
 [Website](https://henrialfonso.com) · [X / @HardAtWorkHenri](https://x.com/HardAtWorkHenri)
 
+## Robotics and simulation
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/rover-perception.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-still.webp"><img width="100%" src="assets/samples/rover-perception.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture></a><br>
+      <strong>Rover perception</strong><br>
+      Camera and LiDAR in Isaac Sim<br>
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/rover-perception.mp4">MP4 · 10 s</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/wheel-mud.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-still.webp"><img width="100%" src="assets/samples/wheel-mud.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture></a><br>
+      <strong>Wheel through mud</strong><br>
+      A granular soil study in Houdini Vellum<br>
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/wheel-mud.mp4">MP4 · 12 s</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/dam-break.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-still.webp"><img width="100%" src="assets/samples/dam-break.webp" alt="Houdini render of water flowing around a post. The MP4 shows stages 5 through 8 side by side."></picture></a><br>
+      <strong>Dam break</strong><br>
+      OpenFOAM, FluidX3D and Houdini<br>
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/dam-break.mp4">MP4 · 15 s</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/vr-teleoperation.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-teleoperation-still.webp"><img width="100%" src="assets/samples/vr-teleoperation.webp" alt="The robot arm lowers its gripper, closes on the orange block and lifts it off the grid."></picture></a><br>
+      <strong>VR teleoperation</strong><br>
+      Robot arm control with a VR headset<br>
+      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/vr-teleoperation.mp4">MP4 · 14 s</a>
+    </td>
+  </tr>
+</table>
+
 ## Open-source contributions
 
 ### Linux kernel
