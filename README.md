@@ -22,7 +22,7 @@ I’m especially interested in what happens when a simulation and real hardware 
   <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="93%" src="assets/samples/dam-break-stages-detail.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture><br><em>Follow the wave around the post in all four views. The lower right shows the Houdini Karma render.</em></p>
 </details>
 
-<details open><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/teleop-night.png"><img width="93%" align="center" src="assets/slim/teleop-day.png" alt="Robot arm teleoperation in a VR headset"></picture></summary>
+<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/teleop-night.png"><img width="93%" align="center" src="assets/slim/teleop-day.png" alt="Robot arm teleoperation in a VR headset"></picture></summary>
   <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="93%" src="assets/samples/vr-controller-detail.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture><br><em>Inside the headset, follow the tracked controller and the gripper as I reach for the orange block.</em></p>
 </details>
 
