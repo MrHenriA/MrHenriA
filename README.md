@@ -10,49 +10,20 @@ I’m especially interested in what happens when a simulation and real hardware 
 
 ## Robotics and simulation
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="100%" src="assets/samples/rover-perception.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture><br>
-      <strong>Rover perception</strong>
-    </td>
-    <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-detail-still.webp"><img width="100%" src="assets/samples/wheel-mud.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture><br>
-      <strong>Wheel through mud</strong>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="100%" src="assets/samples/dam-break-stages.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture><br>
-      <strong>Dam break</strong>
-    </td>
-    <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="100%" src="assets/samples/vr-controller.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture><br>
-      <strong>VR teleoperation</strong>
-    </td>
-  </tr>
-</table>
-
-**Larger views**
-
-<details>
-  <summary>Camera and LiDAR in Isaac Sim</summary>
-  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/rover-perception-detail.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture></p>
+<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/rover-night.png"><img width="93%" align="center" src="assets/slim/rover-day.png" alt="Rover perception in NVIDIA Isaac Sim"></picture></summary>
+  <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="93%" src="assets/samples/rover-perception-detail.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture><br><em>As the rover turns, watch where the amber LiDAR rays hit the box relative to the camera’s field of view.</em></p>
 </details>
 
-<details>
-  <summary>Wheel through simulated mud in Houdini Vellum</summary>
-  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/wheel-mud-detail.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture></p>
+<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/soil-night.png"><img width="93%" align="center" src="assets/slim/soil-day.png" alt="Wheel through simulated mud in Houdini Vellum"></picture></summary>
+  <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-detail-still.webp"><img width="93%" src="assets/samples/wheel-mud-detail.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture><br><em>Watch the tread push material aside and leave a curved rut in the simulated soil.</em></p>
 </details>
 
-<details>
-  <summary>Dam break in OpenFOAM, FluidX3D and Houdini</summary>
-  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/dam-break-stages-detail.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture></p>
+<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/water-night.png"><img width="93%" align="center" src="assets/slim/water-day.png" alt="Dam break in OpenFOAM, FluidX3D and Houdini"></picture></summary>
+  <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="93%" src="assets/samples/dam-break-stages-detail.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture><br><em>Follow the wave around the post in all four views. The lower right shows the Houdini Karma render.</em></p>
 </details>
 
-<details>
-  <summary>Robot arm control from inside the VR headset</summary>
-  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/vr-controller-detail.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture></p>
+<details open><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/teleop-night.png"><img width="93%" align="center" src="assets/slim/teleop-day.png" alt="Robot arm teleoperation in a VR headset"></picture></summary>
+  <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="93%" src="assets/samples/vr-controller-detail.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture><br><em>Inside the headset, follow the tracked controller and the gripper as I reach for the orange block.</em></p>
 </details>
 
 ## Open-source contributions
