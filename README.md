@@ -10,7 +10,7 @@ I’m especially interested in what happens when a simulation and real hardware 
 
 ## Robotics and simulation
 
-<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/rover-night.png"><img width="83%" align="center" src="assets/slim/rover-day.png" alt="Rover perception in NVIDIA Isaac Sim"></picture></summary>
+<details><summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slim/rover-night.png"><img width="53%" align="center" src="assets/slim/rover-day.png" alt="Rover perception in NVIDIA Isaac Sim"></picture></summary>
   <p align="center"><br><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="93%" src="assets/samples/rover-perception-detail.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture><br><em>As the rover turns, watch where the amber LiDAR rays hit the box relative to the camera’s field of view.</em></p>
 </details>
 
