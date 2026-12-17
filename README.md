@@ -1,8 +1,8 @@
-# Hello World, I'm Henri a 90's Polytech.
+# Hello World, I'm Henri Alfonso, a '90s Polytech.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-night.webp"><source media="(prefers-color-scheme: light)" srcset="assets/profile-day.webp"><img alt="HardAtWorkHenri · Applied AI Engineer · Cybersecurity, Robotics and Simulation" width="100%" src="assets/profile-day.webp"></picture>
 
-I build tools to reproduce software failures, trace their causes, and test whether a fix holds up. My work ranges from Linux device drivers to simulated robots and spacecraft software.
+I’m an applied AI engineer based in the Lehigh Valley, Pennsylvania. I build tools to reproduce software failures, trace their causes, and test whether a fix holds up. My work spans Linux device drivers, robotics simulation, and spacecraft software.
 
 I’m especially interested in what happens when a simulation and real hardware disagree. That’s often where I find the next test worth writing.
 
@@ -13,33 +13,47 @@ I’m especially interested in what happens when a simulation and real hardware 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/rover-perception.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-still.webp"><img width="100%" src="assets/samples/rover-perception.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture></a><br>
-      <strong>Rover perception</strong><br>
-      Camera and LiDAR in Isaac Sim<br>
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/rover-perception.mp4">MP4 · 10 s</a>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="100%" src="assets/samples/rover-perception.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture><br>
+      <strong>Rover perception</strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/wheel-mud.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-still.webp"><img width="100%" src="assets/samples/wheel-mud.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture></a><br>
-      <strong>Wheel through mud</strong><br>
-      A granular soil study in Houdini Vellum<br>
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/wheel-mud.mp4">MP4 · 12 s</a>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-detail-still.webp"><img width="100%" src="assets/samples/wheel-mud.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture><br>
+      <strong>Wheel through mud</strong>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/dam-break.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-still.webp"><img width="100%" src="assets/samples/dam-break.webp" alt="Houdini render of water flowing around a post. The MP4 shows stages 5 through 8 side by side."></picture></a><br>
-      <strong>Dam break</strong><br>
-      OpenFOAM, FluidX3D and Houdini<br>
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/dam-break.mp4">MP4 · 15 s</a>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="100%" src="assets/samples/dam-break-stages.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture><br>
+      <strong>Dam break</strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/vr-teleoperation.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-teleoperation-still.webp"><img width="100%" src="assets/samples/vr-teleoperation.webp" alt="The robot arm lowers its gripper, closes on the orange block and lifts it off the grid."></picture></a><br>
-      <strong>VR teleoperation</strong><br>
-      Robot arm control with a VR headset<br>
-      <a href="https://github.com/MrHenriA/MrHenriA/raw/main/assets/samples/vr-teleoperation.mp4">MP4 · 14 s</a>
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="100%" src="assets/samples/vr-controller.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture><br>
+      <strong>VR teleoperation</strong>
     </td>
   </tr>
 </table>
+
+**Larger views**
+
+<details>
+  <summary>Camera and LiDAR in Isaac Sim</summary>
+  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/rover-perception-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/rover-perception-detail.webp" alt="Teal camera frustum and amber LiDAR rays sweep past an obstacle as the rover turns."></picture></p>
+</details>
+
+<details>
+  <summary>Wheel through simulated mud in Houdini Vellum</summary>
+  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/wheel-mud-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/wheel-mud-detail.webp" alt="A turning wheel pushes simulated mud aside and leaves a curved rut."></picture></p>
+</details>
+
+<details>
+  <summary>Dam break in OpenFOAM, FluidX3D and Houdini</summary>
+  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/dam-break-stages-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/dam-break-stages-detail.webp" alt="Four simultaneous dam-break views show the bollard test, OpenFOAM, FluidX3D and the Houdini render."></picture></p>
+</details>
+
+<details>
+  <summary>Robot arm control from inside the VR headset</summary>
+  <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/samples/vr-controller-detail-still.webp"><img width="100%" loading="lazy" src="assets/samples/vr-controller-detail.webp" alt="In the headset view, the tracked VR controller moves as the robot arm reaches toward the orange block."></picture></p>
+</details>
 
 ## Open-source contributions
 
