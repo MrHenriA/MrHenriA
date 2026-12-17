@@ -1,4 +1,4 @@
-# Hello World, Im Henri a 90's Polytech.
+# Hello World, I'm Henri a 90's Polytech.
 
 **Applied AI Engineer · Cybersecurity · Robotics · Simulation Engineering**
 
